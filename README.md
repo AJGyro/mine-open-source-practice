@@ -357,6 +357,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Aj Mendoza](https://github.com/ajmdotdev)
   - [Ajay Anuragi](https://github.com/ajayanuragi)
   - [Ajay Singh](https://github.com/AJcodes42)
+  - [AJ Gyro](https://github.com/AJGyro)
   - [Ajiboso Adeola](https://github.com/Ajiboso-Adeola)
   - [Ajiri Enoch Osiobe](https://github.com/AJ-droi)
   - [Ajith P. Kumar](https://github.com/JOSHI-owo)
